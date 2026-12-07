@@ -6,7 +6,7 @@
 
 | File | Local source | Directory size | Zip size (B) | Zip sha256 | Format | What it is |
 |---|---|---|---|---|---|---|
-| `release/student_vits_kd_fp16.mlpackage.zip` | `p114-models/fcw/export/student_vits_kd_fp16.mlpackage` (research repo / local models folder) | 43M | 41,308,013 | `c8c06a29153aa50d540a930d895f336094f1822332686961f632ed64f2777f21` | Core ML mlpackage, fp16, zipped with `zip -r -X` (hash depends on file timestamps and identifies this zip only) | the distilled ViT-S student, input `frames` multi-array (16 frames), outputs risk and heat |
+| `release/student_vits_kd_fp16.mlpackage.zip` | local models folder | 43M | 41,308,013 | `c8c06a29153aa50d540a930d895f336094f1822332686961f632ed64f2777f21` | Core ML mlpackage, fp16, zipped with `zip -r -X` (hash depends on file timestamps and identifies this zip only) | the distilled ViT-S student, input `frames` multi-array (16 frames), outputs risk and heat |
 
 Load check (`scripts/check_coreml.py`, coremltools on macOS): loaded and ran blank inputs.
 ```
