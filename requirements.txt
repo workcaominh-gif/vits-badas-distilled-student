@@ -1,0 +1,9 @@
+# Versions of the environment used to run the smoke test and render the demo (macOS). Training ran on Colab GPU runtimes; those versions were not recorded (unverified).
+torch==2.15.0
+numpy==2.4.6
+opencv-python==5.1.0
+timm==1.0.31
+pandas
+scikit-learn
+# teacher labelling: see docs/teacher_labeling_excerpt.py (BADAS-Open loader)
+# Core ML check only: coremltools
