@@ -95,7 +95,12 @@ python scripts/render_demo.py --out media/demo.mp4
 
 ## Checkpoints
 
-No PyTorch weights of this model were found on the machine used to prepare this repo, and none appears in the cloud-drive checkpoint listing (searched by name). See `release/CHECKPOINTS.md` and `release/DRIVE_CHECKPOINTS_WANTED.txt`. A Core ML fp16 package exists locally and was load-checked (`scripts/check_coreml.py`); it is prepared as a zip in `release/` (not in git) and will be a release asset. Hash and details in `release/CHECKPOINTS.md`.
+Weights are not in git. They are assets of the GitHub Release [v1.0](https://github.com/workcaominh-gif/vits-badas-distilled-student/releases/tag/v1.0):
+
+- `student_vits_kd_fp16.pt`: PyTorch fp16 weights (`fcw_student.Student` state_dict with `net.*` keys), AP 0.891 / AUC 0.903 on the Nexar official test. Recovered from the project's cloud archive after this README was first written.
+- `student_vits_kd_fp16.mlpackage.zip`: the Core ML fp16 package used on iPhone, load-checked with `scripts/check_coreml.py`.
+
+Download both into `release/`. Sizes and hashes are listed on the release page; licences in NOTICE.md.
 
 ## Data and licences
 
