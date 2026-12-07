@@ -4,7 +4,11 @@ A phone-sized video model (VideoMAE V2 ViT-S, 21.9 M parameters, 16 frames at 8 
 
 ## Demo
 
-![Demo: this model's risk on three Nexar clips](media/demo.gif)
+<!-- inline-videos -->
+**Demo video** ([full-quality file](media/demo.mp4))
+
+https://github.com/user-attachments/assets/541a3061-78df-4f89-b411-8f764f7b3279
+
 
 [Demo video, mp4](media/demo.mp4). Left: a Nexar clip (10 s). Right: this model's saved risk over time, its warning level (yellow line, 0.700) and danger level (red line, 0.971), the annotator's alert time and the marked collision. Only saved model outputs are drawn (`demo_data/clips.json`); nothing is predicted when you render. Re-render with `python scripts/render_demo.py --out media/demo.mp4`.
 
